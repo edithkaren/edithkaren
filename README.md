@@ -39,7 +39,7 @@
 
 I'm **Rudraksh Paliwal** — a **Founder, Agentic AI Engineer, and Full-Stack Systems Architect** building at the intersection of **autonomous AI agents, Generative AI, real-time Computer Vision, and high-craft product engineering**.
 
-Through **Nexenity Technologies**, **TR Studio**, and **techrudra.ai**, I architect end-to-end systems that move from first principles to production: multi-agent orchestrators that reason and call tools, edge-to-cloud vision telemetry pipelines, and full-stack web experiences designed for growth.
+Through **Nexenity Technologies**,and **tr_studio.ai**, I architect end-to-end systems that move from first principles to production: multi-agent orchestrators that reason and call tools, edge-to-cloud vision telemetry pipelines, and full-stack web experiences designed for growth.
 
 - 🤖 **Agentic & GenAI Systems:** Multi-agent orchestration (`LangGraph`, `n8n`), Model Context Protocol (`MCP`), deterministic tool calling, and production RAG pipelines.
 - ⚡ **Systems & Vision Engineering:** Low-latency inference (`TensorFlow Lite`), `gRPC` / `Protobuf v3` streaming, and spatial telemetry (`PostGIS`).
